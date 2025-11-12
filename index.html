@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubra a Palavra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+
+<body>
+
+    <div id="home-screen" class="screen active">
+        <div class="container">
+            <h1>DESCUBRA A PALAVRA</h1>
+            <button id="start-button" class="btn"> COMEÇAR</button>
+        </div>
+    </div>
+    
+    <div id="game-screen" class="screen">
+        <div class="container">
+            <h2>NÍVEL <span id="level-display">1</span></h2>
+            <img id="game-image" src="" alt="Imagem do desafio">
+            <div id="word-container">
+
+            </div>
+            <button id="check-button" class="btn">VERIFICAR</button>
+            <p id="feedback-message"></p>
+        </div>
+    </div>
+
+    <div id="sucess-modal">
+        <div id="modal-content">
+            <h2>PARABÉNS!!!</h2>
+            <p>VOCÊ ACERTOU A PALAVRA</p>
+            <div class="moral-buttons">
+                <button id="next-word-button" class="btn">PRÓXIMA PALAVRA</button>
+                <button id="next-level-button" class="btn btn-secondary">PRÓXIMO NÍVEL</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="tela-final" class="screen">
+        <div class="container">
+            <h1 class="titulo-genio">PARABÉNS!!!</h1>
+            <p class="mensagem-genio">Você é um gênio, conseguiu acertar todas as palavras.</p>
+            <button id="botao-recomecar" class="btn">Recomeçar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
